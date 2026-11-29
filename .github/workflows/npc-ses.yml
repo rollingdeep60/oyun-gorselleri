@@ -1,0 +1,30 @@
+name: npc-ses
+on:
+  push:
+    paths: ['ses/npc/_urls.tsv']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  indir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Indir
+        run: |
+          mkdir -p ses/npc/tr
+          fail=0
+          while IFS=$'\t' read -r f u; do
+            [ -z "$f" ] && continue
+            curl -fsSL --retry 3 -o "ses/npc/tr/$f.mp3" "$u" || { echo "HATA $f"; fail=1; }
+          done < ses/npc/_urls.tsv
+          ls ses/npc/tr | wc -l
+          [ $fail = 0 ]
+      - name: Commit
+        run: |
+          git rm -q ses/npc/_urls.tsv .github/workflows/npc-ses.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add ses/npc/tr
+          git commit -m "NPC Türkçe sesleri (113 mp3) eklendi"
+          git push
