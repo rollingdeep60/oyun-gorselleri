@@ -15,10 +15,6 @@ Bu yüzden bir dosyayı değiştirmek ya da silmek yayındaki oyunu bozmaz; oyun
 | `karakter/portre/` | 38 karakter portresi | Karakter seçimi ve profil |
 | `karakter/model/` | Hazır karakter modelleri (`<sürüm>_<anahtar>.bin`) | Şehir ve profil karakterleri; yoksa cihazda kurulur |
 
-## Geçici: kökteki eski adresler
-`Sea of D Minor.mp3`, `Valhalla Call.mp3` ve `sinir-batik-v1.webp` kökte de duruyor, çünkü v55 ve öncesi bunları
-`main` dalından okuyor. v56 yayına alınınca bu üç dosya silinecek (yeni yerleri `muzik/` ve `harita/`).
-
 ## Yeni dosya eklerken
 1. Dosyayı ilgili klasöre koy (yeni tür ise yeni klasör aç ve bu tabloya ekle).
 2. Commit'le, commit kimliğini oyunun kaynak adres listesine yaz (`city/data/sources.json` ya da `build58.py`).
