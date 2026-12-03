@@ -12,7 +12,6 @@ Bu yüzden bir dosyayı değiştirmek ya da silmek yayındaki oyunu bozmaz; oyun
 | `muzik/` | Tema müzikleri (mp3) | Ayarlar ▸ Ses ▸ müzik listesi |
 | `ses/npc/tr/` | NPC konuşmaları (137 mp3) | Şehirde NPC replikleri |
 | `sehir/v2/` | İzometrik şehir: 218 parça (renk AVIF + derinlik kayıpsız WebP) | Şehir arka planı |
-| `sehir/v1/` | Eski şehir parçaları (renk WebP + derinlik PNG) | Kullanılmıyor (v62 ve öncesi) |
 | `ic/v1/<tür>/` | 8 dükkân içi: renk AVIF + derinlik kayıpsız WebP | Dükkân içleri (şehir gibi pişirilmiş) |
 | `karakter/portre/` | 38 karakter portresi | Karakter seçimi ve profil |
 | `karakter/model/` | Hazır karakter modelleri (`<sürüm>_<anahtar>.bin`) | Şehir ve profil karakterleri; yoksa cihazda kurulur |
