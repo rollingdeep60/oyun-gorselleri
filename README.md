@@ -6,12 +6,14 @@ Bu yüzden bir dosyayı değiştirmek ya da silmek yayındaki oyunu bozmaz; oyun
 
 | Klasör | İçerik | Oyunda nerede |
 |---|---|---|
-| `ada/` | Ada görselleri (kayıpsız WebP, 48 dosya) | Deniz haritası adaları, ada binaları ve kuleleri |
+| `ada/` | Ada görselleri (WebP kalite 90, saydamlık kayıpsız — çarpışma aynı; 48 dosya) | Deniz haritası adaları, ada binaları ve kuleleri |
 | `harita/` | `sinir-batik-v1.webp` | Harita kenarındaki batık gemi mezarlığı |
-| `gemi/s24`, `gemi/s40` | Oyuncu gemisi sayfaları (16 tasarım × 8 açı × 4 hasar) + `dizin.json` | Rota ve Özel gemiler. `s24` telefon, `s40` büyük ekran |
+| `gemi/s24`, `gemi/s40` | Oyuncu gemisi sayfaları (16 tasarım × 8 açı × 4 hasar; WebP kalite 90, saydamlık kayıpsız) + `dizin.json` | Rota ve Özel gemiler. `s24` telefon, `s40` büyük ekran |
 | `muzik/` | Tema müzikleri (mp3) | Ayarlar ▸ Ses ▸ müzik listesi |
 | `ses/npc/tr/` | NPC konuşmaları (137 mp3) | Şehirde NPC replikleri |
-| `sehir/v1/` | İzometrik şehir: 218 parça (renk WebP + derinlik PNG) | Şehir arka planı |
+| `sehir/v2/` | İzometrik şehir: 218 parça (renk AVIF + derinlik kayıpsız WebP) | Şehir arka planı |
+| `sehir/v1/` | Eski şehir parçaları (renk WebP + derinlik PNG) | Kullanılmıyor (v62 ve öncesi) |
+| `ic/v1/<tür>/` | 8 dükkân içi: renk AVIF + derinlik kayıpsız WebP | Dükkân içleri (şehir gibi pişirilmiş) |
 | `karakter/portre/` | 38 karakter portresi | Karakter seçimi ve profil |
 | `karakter/model/` | Hazır karakter modelleri (`<sürüm>_<anahtar>.bin`) | Şehir ve profil karakterleri; yoksa cihazda kurulur |
 
