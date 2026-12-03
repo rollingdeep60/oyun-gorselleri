@@ -14,9 +14,13 @@ Bu yüzden bir dosyayı değiştirmek ya da silmek yayındaki oyunu bozmaz; oyun
 | `sehir/v2/` | İzometrik şehir: 218 parça (renk AVIF + derinlik kayıpsız WebP) | Şehir arka planı |
 | `ic/v1/<tür>/` | 8 dükkân içi: renk AVIF + derinlik kayıpsız WebP | Dükkân içleri (şehir gibi pişirilmiş) |
 | `karakter/portre/` | 38 karakter portresi | Karakter seçimi ve profil |
-| `karakter/model/` | Hazır karakter modelleri (`<sürüm>_<anahtar>.bin`) | Şehir ve profil karakterleri; yoksa cihazda kurulur |
+| `karakter/model/` | Hazır karakter modelleri (`<sürüm>_<anahtar>.bin`): karakterler, eşyalar ve zırh katmanları (38 görünüş + Kızıl Kaptan × 6 kademe) | Şehir, dükkân ve Karakterim; yoksa cihazda kurulur |
 
 ## Yeni dosya eklerken
 1. Dosyayı ilgili klasöre koy (yeni tür ise yeni klasör aç ve bu tabloya ekle).
 2. Commit'le, commit kimliğini oyunun kaynak adres listesine yaz (`city/data/sources.json` ya da `build58.py`).
 3. Eski commit'teki dosyalar silinse bile eski oyun sürümleri çalışmaya devam eder.
+
+## Karakter modelleri hakkında
+Dosya adının başındaki sürüm (`pgrwba`) oyundaki SDF karakter kodunun özetidir. Karakter, eşya ya da zırh **çizim kodu** değişirse
+sürüm değişir ve bütün modellerin yeniden üretilip yüklenmesi gerekir. Animasyon, kılıf, kamera gibi değişiklikler sürümü etkilemez.
