@@ -27,3 +27,6 @@ Dosya adının başındaki sürüm (`pgrwba`) oyunda sabit yazılı model sürü
 (sdfChar, sdfGear, sdfProp, sdfSword, SDF modülü) değiştiğinde sürüm elle değiştirilir ve modeller yeniden üretilip yüklenir.
 Animasyon, kılıf, kamera, gölgelendirici gibi değişiklikler modelleri etkilemez.
 Kılıçlar (`sw_0` … `sw_9`, sdfSword) 6 dosyadır; eski kılıç modelleri (g_kilic, g_kilicK) silindi.
+Zırh katmanları 234 dosyadır (38 görünüş + Kızıl Kaptan × 6 kademe). Tarifte `zv` (oyunda `ZIRH_V`) zırh tasarımının sürümüdür:
+zırh çizim kodu değişince yalnız bu sayı artırılır ve 234 zırh modeli yeniden üretilir; `SDFQ.ver` değişmez, karakter ve eşya modelleri aynı kalır.
+Şu anki tasarım `zv:2`: +0 Güverte Yeleği, +3 Akıncı Brigandini, +6 Kaptan Kürası, +7 Fırtına Kürası, +8 Lanetli Kemik, +9 Kraken Lordu. Eski zırh modelleri silindi.
