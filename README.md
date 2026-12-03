@@ -22,5 +22,7 @@ Bu yüzden bir dosyayı değiştirmek ya da silmek yayındaki oyunu bozmaz; oyun
 3. Eski commit'teki dosyalar silinse bile eski oyun sürümleri çalışmaya devam eder.
 
 ## Karakter modelleri hakkında
-Dosya adının başındaki sürüm (`pgrwba`) oyundaki SDF karakter kodunun özetidir. Karakter, eşya ya da zırh **çizim kodu** değişirse
-sürüm değişir ve bütün modellerin yeniden üretilip yüklenmesi gerekir. Animasyon, kılıf, kamera gibi değişiklikler sürümü etkilemez.
+Dosya adının başındaki sürüm (`pgrwba`) oyunda sabit yazılı model sürümüdür (`SDFQ.ver`). Karakter, eşya, zırh ya da kılıç **çizim kodu**
+(sdfChar, sdfGear, sdfProp, sdfSword, SDF modülü) değiştiğinde sürüm elle değiştirilir ve modeller yeniden üretilip yüklenir.
+Animasyon, kılıf, kamera, gölgelendirici gibi değişiklikler modelleri etkilemez.
+Kılıçlar (`sw_0` … `sw_9`, sdfSword) 6 dosyadır; eski kılıç modelleri (g_kilic, g_kilicK) silindi.
