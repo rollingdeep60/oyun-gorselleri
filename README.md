@@ -13,6 +13,7 @@ Bu yüzden bir dosyayı değiştirmek ya da silmek yayındaki oyunu bozmaz; oyun
 | `ses/npc/tr/` | NPC konuşmaları (137 mp3) | Şehirde NPC replikleri |
 | `sehir/v2/` | İzometrik şehir: 218 parça (renk AVIF + derinlik kayıpsız WebP) | Şehir arka planı |
 | `ic/v1/<tür>/` | 8 dükkân içi: renk AVIF + derinlik kayıpsız WebP | Dükkân içleri (şehir gibi pişirilmiş) |
+| `video/kanli-sikke/` | 2D Kanlı Sikke sahnesi (MP4, 600×450): `bekle` ve `karistir` döngü, `tura` ve `yazi` sonuç | 2D mod · Kanlı Sikke ekranı |
 | `karakter/portre/` | 38 karakter portresi | Karakter seçimi ve profil |
 | `karakter/model/` | Hazır karakter modelleri (`<sürüm>_<anahtar>.bin`): karakterler, eşyalar ve zırh katmanları (38 görünüş + Kızıl Kaptan × 6 kademe) | Şehir, dükkân ve Karakterim; yoksa cihazda kurulur |
 
