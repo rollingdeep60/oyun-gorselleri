@@ -26,7 +26,9 @@ Bu yüzden bir dosyayı değiştirmek ya da silmek yayındaki oyunu bozmaz; oyun
 Dosya adının başındaki sürüm (`pgrwba`) oyunda sabit yazılı model sürümüdür (`SDFQ.ver`). Karakter, eşya, zırh ya da kılıç **çizim kodu**
 (sdfChar, sdfGear, sdfProp, sdfSword, SDF modülü) değiştiğinde sürüm elle değiştirilir ve modeller yeniden üretilip yüklenir.
 Animasyon, kılıf, kamera, gölgelendirici gibi değişiklikler modelleri etkilemez.
-Kılıçlar (`sw_0` … `sw_9`, sdfSword) 6 dosyadır; eski kılıç modelleri (g_kilic, g_kilicK) silindi.
-Zırh katmanları 234 dosyadır (38 görünüş + Kızıl Kaptan × 6 kademe). Tarifte `zv` (oyunda `ZIRH_V`) zırh tasarımının sürümüdür:
-zırh çizim kodu değişince yalnız bu sayı artırılır ve 234 zırh modeli yeniden üretilir; `SDFQ.ver` değişmez, karakter ve eşya modelleri aynı kalır.
-Şu anki tasarım `zv:2`: +0 Güverte Yeleği, +3 Akıncı Brigandini, +6 Kaptan Kürası, +7 Fırtına Kürası, +8 Lanetli Kemik, +9 Kraken Lordu. Eski zırh modelleri silindi.
+Ekipman setleri (her kademe tek set: +0 Güverte, +3 Akıncı, +6 Kaptan, +7 Kara Çelik, +8 Lanetli Kemik, +9 Kraken Lordu) iki sürüm sayısıyla adlanır;
+`SDFQ.ver` değişmez, karakter modelleri aynı kalır:
+- Zırh katmanları 234 dosyadır (38 görünüş + Kızıl Kaptan × 6 kademe). Tarifte `zv` (oyunda `ZIRH_V`) zırh tasarımının sürümüdür; şu an `zv:3`.
+- Şapka, kemer, çizme (sol/sağ), tabanca ve kılıç (`g_sapka_`, `g_kemer_`, `g_cizmeL_`, `g_cizmeR_`, `g_tabanca_`, `sw_` × 6 kademe) 36 dosyadır.
+  Tarifte `sv` (oyunda `SET_V`) bu eşyaların tasarım sürümüdür; şu an `sv:1`.
+Zırh ya da eşya çizim kodu değişince yalnız ilgili sayı artırılır ve o modeller yeniden üretilip yüklenir; eski modeller silinir.
