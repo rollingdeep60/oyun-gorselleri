@@ -15,6 +15,7 @@ Bu yüzden bir dosyayı değiştirmek ya da silmek yayındaki oyunu bozmaz; oyun
 | `ic/v1/<tür>/` | 8 dükkân içi: renk AVIF + derinlik kayıpsız WebP | Dükkân içleri (şehir gibi pişirilmiş) |
 | `video/kanli-sikke/` | 2D Kanlı Sikke sahnesi (MP4, 600×450): `bekle` ve `karistir` döngü, `tura` ve `yazi` sonuç | 2D mod · Kanlı Sikke ekranı |
 | `karakter/portre/` | 38 karakter portresi | Karakter seçimi ve profil |
+| `esya/v1/` | Eşya büyük görselleri (512×512 WebP, saydam): `<yuva>_<kademe>.webp` — yuva sapka, zirh, kilic, tabanca, kemer, cizme; kademe 0, 3, 6, 7, 8, 9 (setler) | Demirci (yükseltme sunağında havada duran eşya) |
 | `karakter/model/` | Hazır karakter modelleri (`<sürüm>_<anahtar>.bin`): karakterler, eşyalar ve zırh katmanları (38 görünüş + Kızıl Kaptan × 6 kademe) | Şehir, dükkân ve Karakterim; yoksa cihazda kurulur |
 
 ## Yeni dosya eklerken
