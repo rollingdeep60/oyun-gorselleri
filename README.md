@@ -16,6 +16,8 @@ Bu yüzden bir dosyayı değiştirmek ya da silmek yayındaki oyunu bozmaz; oyun
 | `video/kanli-sikke/` | 2D Kanlı Sikke sahnesi (MP4, 600×450): `bekle` ve `karistir` döngü, `tura` ve `yazi` sonuç | 2D mod · Kanlı Sikke ekranı |
 | `karakter/portre/` | 38 karakter portresi | Karakter seçimi ve profil |
 | `esya/v1/` | Eşya büyük görselleri (512×512 WebP, saydam): `<yuva>_<kademe>.webp` — yuva sapka, zirh, kilic, tabanca, kemer, cizme; kademe 0, 3, 6, 7, 8, 9 (setler) | Demirci (yükseltme sunağında havada duran eşya) |
+| `esya/ikonlar.webp` | Eşya ikonları görsel dizisi (1536×1536 WebP, saydam; 6 yuva × 6 set kademesi) | Karakterim, Envanter ve Demirci eşya kutuları |
+| `demirci/` | 2D Demirci sunağının örs ve çekiç görselleri (`ors.webp`, `cekic.webp` — Usta Demirkol'un çekici) | WebGL2 olmayan cihazlarda Demirci sunağı |
 | `karakter/model/` | Hazır karakter modelleri (`<sürüm>_<anahtar>.bin`): karakterler, eşyalar ve zırh katmanları (39 görünüş — Usta Demirkol dahil — + Kızıl Kaptan × 6 kademe) | Şehir, dükkân ve Karakterim; yoksa cihazda kurulur |
 
 ## Yeni dosya eklerken
