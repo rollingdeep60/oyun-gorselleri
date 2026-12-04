@@ -32,4 +32,5 @@ Ekipman setleri (her kademe tek set: +0 Güverte, +3 Akıncı, +6 Kaptan, +7 Kar
 - Zırh katmanları 234 dosyadır (38 görünüş + Kızıl Kaptan × 6 kademe). Tarifte `zv` (oyunda `ZIRH_V`) zırh tasarımının sürümüdür; şu an `zv:3`.
 - Şapka, kemer, çizme (sol/sağ), tabanca ve kılıç (`g_sapka_`, `g_kemer_`, `g_cizmeL_`, `g_cizmeR_`, `g_tabanca_`, `sw_` × 6 kademe) 36 dosyadır.
   Tarifte `sv` (oyunda `SET_V`) bu eşyaların tasarım sürümüdür; şu an `sv:1`.
+Demirci sunağının örsü ve çekici (`g_ors_0`, `g_cekic_0`, tarifte `sv`) 2 dosyadır; set eşyalarıyla aynı kurala uyar.
 Zırh ya da eşya çizim kodu değişince yalnız ilgili sayı artırılır ve o modeller yeniden üretilip yüklenir; eski modeller silinir.
